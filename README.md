@@ -1,4 +1,4 @@
-# Playwright + TypeScript – TodoMVC (sửa trên máy)
+# Playwright + TypeScript – TodoMVC
 
 Bộ test tự động cho trang https://demo.playwright.dev/todomvc và API https://jsonplaceholder.typicode.com
 
