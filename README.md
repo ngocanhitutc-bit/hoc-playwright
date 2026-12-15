@@ -23,5 +23,5 @@ Bộ test tự động cho trang https://demo.playwright.dev/todomvc và API htt
 ## Cách chạy
 1. Cài thư viện: `npm ci`
 2. Cài trình duyệt: `npx playwright install`
-3. Chạy toàn bộ test: npx playwright test (config đã chỉ thử mục testDir)
-4. Xem báo cáo: npx playwright show-report
+3. Chạy toàn bộ test: `npx playwright test` (config đã chỉ thư mục testDir)
+4. Xem báo cáo: `npx playwright show-report`
