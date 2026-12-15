@@ -25,3 +25,7 @@ Bộ test tự động cho trang https://demo.playwright.dev/todomvc và API htt
 2. Cài trình duyệt: `npx playwright install`
 3. Chạy toàn bộ test: `npx playwright test` (config đã chỉ thư mục testDir)
 4. Xem báo cáo: `npx playwright show-report`
+
+
+## Ghi chú học tập
+Xem [sổ tay ôn tập](hoc-tap/SO-TAY-ON-TAP.md): lệnh hay dùng, kiến thức từng buổi, câu hỏi phỏng vấn, bài tự luyện.
